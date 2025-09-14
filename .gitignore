@@ -1,0 +1,19 @@
+# Gradle files
+.gradle/
+build/
+
+# Log files
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Local properties
+local.properties

@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+</head>
+<body>
+    <h1>Welcome, ${user.name}!</h1>
+    <p>This is your profile page.</p>
+    <a href="/logout">Logout</a>
+</body>
+</html>
